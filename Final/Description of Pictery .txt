@@ -1,0 +1,13 @@
+📝 Deskripsi Website Pictery
+ 
+Pictery adalah platform untuk menjelajahi koleksi gambar, ide, serta inspirasi yang dirancang dengan gaya dan kemudahan penggunaan yang mirip dengan Pinterest. Di website ini kita bisa menemukan berbagai konten menarik dari berbagai kategori, menyimpan hal-hal yang disukai.
+ 
+✨ Fitur Utama:
+ 
+- Home page: Konten tersusun secara rapi dalam format kolom yang memudahkan kamu menggulir dan menjelajahi gambar tanpa terasa membosankan.
+
+- Like button: Setiap kiriman dilengkapi tombol "Suka" untuk menandai konten yang kamu sukai, sehingga bisa dengan mudah dilihat kembali kapan saja.
+
+- Dark mode: Tersedia fitur Mode Gelap yang bisa diaktifkan kapan saja, mengurangi ketegangan mata saat menjelajah di ruangan minim cahaya atau malam hari.
+
+Kami memohon maaf apabila adanya kekurangan pengembangan ide dari website untuk projek ini 🙏
